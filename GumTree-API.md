@@ -5,7 +5,7 @@ It is possible to process source code file directly from the Java code. Here are
 ```
 String file = "myfile.java"
 TreeContext tc = TreeGeneratorRegistry.getInstance().getGenerator(file).generateFromFile(file);
-ITree t = tc.getRoot() // return the tree of the tree
+ITree t = tc.getRoot() // return the root of the tree
 ```
 
 ## Getting the mappings between two trees
