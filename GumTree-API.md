@@ -1,6 +1,6 @@
 It is possible to process source code file directly from the Java code. Here are some examples.
 
-## Parsing a file.
+## Parsing a file
 
 ```
 String file = "myfile.java"
