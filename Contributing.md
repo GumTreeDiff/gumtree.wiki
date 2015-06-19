@@ -8,5 +8,5 @@ We welcome new contributers to GumTree. The process we use is the following:
 # Preparing a new release
 
 ```
-mvn release:update-versions -DdevelopmentVersion=VERSION
+mvn versions:set -DnewVersion=NEW_VERSION
 ```
