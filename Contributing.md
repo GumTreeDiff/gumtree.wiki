@@ -1,9 +1,16 @@
 We welcome new contributers to GumTree. The process we use is the following:
+# Branch policy
 
-* The master branch is always compilable and deployable and contains the bleeding edge.
-* Bugfixes are directly commited to the master branch.
+## Master branch
+
+* The `master` branch is always compilable and deployable and contains all gumtree releases.
 * Specific releases are associated to tags. Tags are named using semantic versioning.
-* New features are developed in dedicated branches. These branches are then pull-requested and peer-reviewed before being integrated.
+* Bugfixes are directly commited to the `master` branch.
+
+## Develop branch
+
+* Development takes place on the `develop` branch.
+* New features are developed in dedicated branches. These branches are then pull-requested into `develop` and peer-reviewed before integration.
 
 # Preparing a new release
 
