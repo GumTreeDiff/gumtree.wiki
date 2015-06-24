@@ -3,7 +3,7 @@ We welcome new contributers to GumTree. The process we use is the following:
 # Release policy
 
 GumTree is released regularly. The versions number follow the semantic versioning scheme. Each release is associated to a tag in the master branch. Major releases are associated to a name. The current list of releases is:
-- Oak (v1.0.0)
+- Acacia (v1.0.0)
 
 We will also try to associate a working jar to each release.
 
