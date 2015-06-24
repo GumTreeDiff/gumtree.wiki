@@ -22,8 +22,10 @@ Since we do not currently have enough manpower to maintain multiple stable relea
 * Development takes place on the `develop` branch.
 * New features are developed in dedicated branches. These branches are then pull-requested into `develop` and peer-reviewed before integration.
 
+# Code policy
+
+GumTree has strict coding style policies. There are enforced using checkstyle. To check if you code is compliant, use the command `mvn checkstyle:check`.
+
 # Preparing a new release
 
-```
-mvn versions:set -DnewVersion=NEW_VERSION
-```
+First, it is required to update the version number in the pom of all modules, using the following command: `mvn versions:set -DnewVersion=NEW_VERSION`.
