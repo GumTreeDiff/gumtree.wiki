@@ -14,10 +14,10 @@ ITree t = tc.getRoot(); // return the root of the tree
 
 ## Using a specific generator
 
-``
+```
 String file = "myfile.java";
 ITree tree = new JdtTreeGenerator().generateFromString(input).getRoot();
-``
+```
 
 # Getting the mappings between two trees
 
