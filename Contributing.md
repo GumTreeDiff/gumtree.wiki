@@ -7,6 +7,8 @@ GumTree is released regularly. The versions number follow the semantic versionin
 
 We will also try to associate a working jar to each release.
 
+Since we do not currently have enough manpower to maintain multiple stable releases, whenever a new major release is handed-out, the maintenance stop on the previous release.
+
 # Branch policy
 
 ## Master branch
