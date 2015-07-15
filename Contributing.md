@@ -29,9 +29,18 @@ GumTree has strict coding style policies. There are enforced using checkstyle. T
 
 # Preparing a new release
 
-First, it is required to update the version number in the pom of all modules, using the following commands: 
+First, it is required to update the version number in the pom of all modules, using the following commands. The version used to the release should not have a trailing `-SNAPSHOT`.
 
 ```
+git checkout master
+git merge develop
 mvn versions:set -DnewVersion=NEW_VERSION
 mvn clean deploy -Drelease
+```
+
+Once the artifacts are released, set a new version number, that ends with `-SNAPSHOT`.
+
+```
+git checkout develop
+mvn versions:set -DnewVersion=NEW_VERSION
 ```
