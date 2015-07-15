@@ -4,6 +4,7 @@ We welcome new contributers to GumTree. The process we use is the following:
 
 GumTree is released regularly. The versions number follow the semantic versioning scheme. Each release is associated to a tag in the master branch. Major releases are associated to a name. The current list of releases is:
 - Acacia (v1.0.0)
+- Baobab (v2.0.0)
 
 We will also try to associate a working jar to each release.
 
@@ -28,4 +29,9 @@ GumTree has strict coding style policies. There are enforced using checkstyle. T
 
 # Preparing a new release
 
-First, it is required to update the version number in the pom of all modules, using the following command: `mvn versions:set -DnewVersion=NEW_VERSION`.
+First, it is required to update the version number in the pom of all modules, using the following commands: 
+
+```
+mvn versions:set -DnewVersion=NEW_VERSION
+mvn clean deploy -Drelease
+```
