@@ -4,7 +4,7 @@ To integrate GumTree with VCSs, you first have to place a `gumtree` command in y
 
 To use GumTree within git you can use the following command : 
 
-`git difftool -x gumtree --d`
+`git difftool -x gumtree webdiff --d`
 
 You can also set gumtree as the default diff tool by adding this content in `~/.gitconfig` : 
 
@@ -13,7 +13,7 @@ You can also set gumtree as the default diff tool by adding this content in `~/.
 tool = gumtree
 
 [difftool "gumtree"]
-cmd = gumtree $LOCAL $REMOTE
+cmd = gumtree webdiff $LOCAL $REMOTE
 ```
 
 and then use `git difftool -d`.
