@@ -4,7 +4,15 @@ GumTree requires Java 1.8 to run. Also we use Gradle to manage the dependencies 
 
 ## From source
 
-Note that you need Maven to compile GumTree. You can clone GumTree with the following command: `git clone https://github.com/GumTreeDiff/gumtree.git`.
+You can build GumTree with the following commands: 
+
+```
+git clone https://github.com/GumTreeDiff/gumtree.git
+cd gumtree
+./gradlew build
+```
+
+You will have a distribution of GumTree in the `dist/build/distributions` folder.
 
 ## From maven
 
