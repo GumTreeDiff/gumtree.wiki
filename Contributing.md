@@ -25,22 +25,17 @@ Since we do not currently have enough manpower to maintain multiple stable relea
 
 # Code policy
 
-GumTree has strict coding style policies. There are enforced using checkstyle. To check if you code is compliant, use the command `mvn checkstyle:check`.
+GumTree has strict coding style policies. There are enforced using checkstyle. To check if you code is compliant, use the command `gradle check`.
 
 # Preparing a new release
 
-First, it is required to update the version number in the pom of all modules, using the following commands. The version used to the release should not have a trailing `-SNAPSHOT`.
+First, it is required to update the version number in the pom of all modules, using the following commands. The version used to the release should not have a trailing `-SNAPSHOT`. The version has to be edited in the root `build.gradle` file.
 
 ```
 git checkout master
 git merge develop
-mvn versions:set -DnewVersion=NEW_VERSION
-mvn clean deploy -Drelease
+gradle build -Pmvn
+gradle uploadArchives
 ```
 
-Once the artifacts are released, set a new version number, that ends with `-SNAPSHOT`.
-
-```
-git checkout develop
-mvn versions:set -DnewVersion=NEW_VERSION
-```
+Once the artifacts are released, checkout the `develop` branch and set a new version number, that ends with `-SNAPSHOT` in the root `build.gradle` file.
