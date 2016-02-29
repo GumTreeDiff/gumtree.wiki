@@ -12,13 +12,19 @@ cd gumtree
 ./gradlew build
 ```
 
-You will have a distribution of GumTree in the `dist/build/distributions` folder.
+You will have a `tar.gz` distribution of GumTree in the `dist/build/distributions` folder.
 
 ## From maven
 
 GumTree's Maven modules are available here: [http://mvnrepository.com/artifact/com.github.gumtreediff](http://mvnrepository.com/artifact/com.github.gumtreediff).
 
 # Usage
+
+## From the distribution
+
+You can unzip the archives previously described, and just run the `gumtree` binary suited to your system. The `gumtree` binary takes a command as first parameter. For instance `gumtree webdiff file1.java file2.java` will perform a diff and will display it in a browser.
+
+## From Java
 
 The class to run any command line in GumTree is `fr.labri.gumtree.client.Run`. You can check out the help of this class to discover the main commands.
 
