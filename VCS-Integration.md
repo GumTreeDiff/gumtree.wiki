@@ -1,12 +1,12 @@
-To integrate GumTree with VCSs, you first have to place a `gumtree` command in your path that executes `java -jar gumtree.jar`
+To integrate GumTree with VCSs, you first have to place the gumtree executable (either `gumtree` on Linux and Mac OS or `gumtree.bat` on Windows) in your path.
 
 # Git integration
 
 To use GumTree within git you can use the following command : 
 
-`git difftool -x gumtree webdiff --d`
+`git difftool -x gumtree webdiff --d` (by replacing `gumtree` by the name of the executable on your system)
 
-You can also set gumtree as the default diff tool by adding this content in `~/.gitconfig` : 
+You can also set gumtree as the default external diff tool by adding this content in `~/.gitconfig` : 
 
 ```
 [diff]
