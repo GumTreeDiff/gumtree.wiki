@@ -1,5 +1,4 @@
-It is possible to process source code file directly from the Java code. To use the GumTree API, we recommend to launch your program using the classpath of the gumtree-all project, which contains all the dependencies.
- Here are some examples.
+It is possible to process source code file directly from the Java code. To use the GumTree API, we recommend to launch your program using the classpath of the `dist` project, which contains all the dependencies. Here are some examples.
 
 # Parsing a file
 
