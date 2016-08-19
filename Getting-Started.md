@@ -18,6 +18,10 @@ You will have a `tar.gz` distribution of GumTree in the `dist/build/distribution
 
 GumTree's Maven modules are available here: [http://mvnrepository.com/artifact/com.github.gumtreediff](http://mvnrepository.com/artifact/com.github.gumtreediff).
 
+## Dealing with C files
+
+To be able to deal with C code, you have to compile an external tool, [cgum](https://github.com/GumTreeDiff/cgum), and make it available in the path.
+
 # Usage
 
 ## From the distribution
