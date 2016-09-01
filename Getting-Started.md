@@ -2,6 +2,13 @@
 
 GumTree requires Java 1.8 to run. Also we use Gradle to manage the dependencies and the build of GumTree. We therefore recommend also to have Gradle.
 
+## Prerequisites
+
+* You have to install [srcML](http://www.srcml.org/) if you want to analyze C++ and C# code
+* You have to install [cgum](https://github.com/GumTreeDiff/cgum), if you want to analyze C code
+
+Both tools have to be available in your system's path.
+
 ## From source
 
 You can build GumTree with the following commands: 
@@ -21,10 +28,6 @@ GumTree's Maven modules are available here: [http://mvnrepository.com/artifact/c
 ## From nightlies
 
 You can also download the nightly version on [Bintray](https://bintray.com/jrfaller/GumTree/nightlies/99.99.99#files).
-
-## Dealing with C files
-
-To be able to deal with C code, you have to compile an external tool, [cgum](https://github.com/GumTreeDiff/cgum), and make it available in the path.
 
 # Usage
 
