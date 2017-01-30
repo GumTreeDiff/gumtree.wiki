@@ -16,7 +16,7 @@ You can build GumTree with the following commands:
 ```
 git clone https://github.com/GumTreeDiff/gumtree.git
 cd gumtree
-./gradlew build
+./gradlew build -x test
 ```
 
 You will have a `tar.gz` distribution of GumTree in the `dist/build/distributions` folder.
