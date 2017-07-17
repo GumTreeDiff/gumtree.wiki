@@ -8,7 +8,7 @@ GumTree is released regularly. The versions number follow the semantic versionin
 
 We will also try to associate a working jar to each release.
 
-Since we do not currently have enough manpower to maintain multiple stable releases, whenever a new major release is handed-out, the maintenance stop on the previous release.
+Since we do not currently have enough manpower to maintain multiple stable releases, whenever a new major release is handed-out, the maintenance stops on the previous release.
 
 # Branch policy
 
@@ -16,7 +16,7 @@ Since we do not currently have enough manpower to maintain multiple stable relea
 
 * The `master` branch is supposed to be always working and contains all gumtree releases.
 * Specific releases are associated to tags. Tags are named using semantic versioning.
-* Bugfixes are directly commited to the `master` branch.
+* Bugfixes are directly committed to the `master` branch.
 
 ## Develop branch
 
