@@ -15,7 +15,7 @@ ITree t = tc.getRoot(); // return the root of the tree
 
 ```
 String file = "myfile.java";
-ITree tree = new JdtTreeGenerator().generateFromString(input).getRoot();
+ITree tree = new JdtTreeGenerator().generateFromString(file).getRoot();
 ```
 
 # Getting the mappings between two trees
