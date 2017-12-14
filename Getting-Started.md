@@ -24,7 +24,7 @@ You will have a `zip` distribution of GumTree in the `dist/build/distributions` 
 ### Windows notes
 
 1. Instead of `./gradlew build -x test`, run `gradlew.bat build -x test`
-2. If you get an `The input line is too long. The syntax of the command is incorrect.` error when trying to run either  `gumtree.bat`, then you've just bumped into the #72 issue, see comments for possible workarounds.
+2. If you get an `The input line is too long. The syntax of the command is incorrect.` error when trying to run `gumtree.bat`, then you've just bumped into [a Gradle issue](https://github.com/GumTreeDiff/gumtree/issues/72), see comments from there for possible workarounds.
 
 ## From maven
 
