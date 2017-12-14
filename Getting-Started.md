@@ -21,6 +21,11 @@ cd gumtree
 
 You will have a `zip` distribution of GumTree in the `dist/build/distributions` folder. The `gumtree` binary is located in the `bin` folder contained in this archive.
 
+### Windows notes
+
+1. Instead of `./gradlew build -x test`, run `gradlew.bat build -x test`
+2. If you get an `The input line is too long. The syntax of the command is incorrect.` error when trying to run either  `gumtree.bat`, then you've just bumped into the #72 issue, see comments for possible workarounds.
+
 ## From maven
 
 GumTree's Maven modules are available here: [http://mvnrepository.com/artifact/com.github.gumtreediff](http://mvnrepository.com/artifact/com.github.gumtreediff).
