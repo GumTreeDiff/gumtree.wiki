@@ -41,7 +41,7 @@ gradle uploadArchives -Pmvn
 
 Once the artifacts are released, checkout the `develop` branch and set a new version number, that ends with `-SNAPSHOT` in the root `build.gradle` file.
 
-# Auto-release
+# Auto-release
 
 To deploy automatically on GitHub release, just merge develop on the master branch and create a tag. Then push to the origin repository, and Travis will take care of deploying.
 
