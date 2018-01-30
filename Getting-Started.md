@@ -9,7 +9,11 @@ GumTree requires Java 1.8 to run. Also we use Gradle to manage the dependencies 
 
 Both tools have to be available in your system's path.
 
-## From source
+## From a release
+
+You can download a release of GumTree directly on [GitHub](https://github.com/GumTreeDiff/gumtree/releases). Unzip the file and you will find gumtree's binaries in the `bin` folder.
+
+## From the sources
 
 You can build GumTree with the following commands: 
 
@@ -30,9 +34,9 @@ You will have a `zip` distribution of GumTree in the `dist/build/distributions` 
 
 GumTree's Maven modules are available here: [http://mvnrepository.com/artifact/com.github.gumtreediff](http://mvnrepository.com/artifact/com.github.gumtreediff).
 
-## From nightlies
+## From Docker
 
-You can also download the nightly version on [Bintray](https://bintray.com/jrfaller/GumTree/nightlies/99.99.99#files).
+You can use our docker image. Follow [our instructions](https://github.com/GumTreeDiff/gumtree/tree/develop/docker).
 
 # Usage
 
