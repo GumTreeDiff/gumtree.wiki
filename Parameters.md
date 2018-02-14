@@ -3,7 +3,7 @@
 ## Webdiff
 
 | Name  | Description | Default |
-| ------------- | ------------- |
+| --- | --- | --- |
 | **gt.webdiff.port** | GumTree's listening port | 4567 |
 
 *  
