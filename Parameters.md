@@ -21,5 +21,8 @@
 
 ## External tools
 
-* **gt.cgum.path** path to cgum
-* **gt.srcml.path** path to srcml
+| Name  | Description | Default |
+| --- | --- | --- |
+| **gt.cgum.path** | path to cgum | cgum |
+| **gt.srcml.path** | path to srcml | srcml |
+| **gt.pp.path** | path to pythonparser | pythonparser |
