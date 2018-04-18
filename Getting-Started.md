@@ -46,6 +46,6 @@ You can unzip the archive previously described, and just run the `gumtree` binar
 
 ## From Java
 
-The class containing the `main` method to run GumTree is `fr.labri.gumtree.client.Run`. You can run this class without parameters to find out the available commands. Note that if you want to have all available commands and parsers at your disposal, you need to set up the classpath to include the projects of the gumtree distribution.
+The class containing the `main` method to run GumTree is `com.github.gumtreediff.client.Run`. You can run this class without parameters to find out the available commands. Note that if you want to have all available commands and parsers at your disposal, you need to set up the classpath to include the projects of the gumtree distribution.
 
 For instance, the arguments `webdiff file1.java file2.java` will compute the diff between file1.java and file2.java, and launch a local web server that will show you the output of the diff. This server is accessible via the URL [http://localhost:4567/](http://localhost:4567/).
