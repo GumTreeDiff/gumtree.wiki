@@ -1,3 +1,8 @@
+In this page, you'll find the exhaustive list of language and backends available in GumtTee. For each backend you will find a status, either:
+* ok: backend is working fine
+* error: backend is known to have issues
+* unknown: backend has not received enough testing
+
 # C
 
 * cgum backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
