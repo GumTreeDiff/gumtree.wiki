@@ -17,7 +17,7 @@
 
 # Java
 
-* JDT backend (default)
+* JDT backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
 * JavaParser backend
 * srcML backend
 
@@ -27,7 +27,7 @@
 
 # Python
 
-* pythonparser backend (default)
+* pythonparser backend (default) ![status](https://img.shields.io/badge/status-error-red.svg)
 
 # R
 
