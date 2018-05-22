@@ -1,29 +1,29 @@
 # C
 
-* cgum backend (default)
-* srcML backend
+* cgum backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
+* srcML backend ![status](https://img.shields.io/badge/status-ok-green.svg)
 
 # C++
 
-* srcML backend (default)
+* srcML backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
 
 # C#
 
-* srcML backend (default)
+* srcML backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
 
 # CSS
 
-* phcss (default)
+* phcss (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
 
 # Java
 
 * JDT backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
-* JavaParser backend
-* srcML backend
+* JavaParser backend ![status](https://img.shields.io/badge/status-unknown-orange.svg)
+* srcML backend ![status](https://img.shields.io/badge/status-ok-green.svg)
 
 # JavaScript
 
-* Rhino backend (default)
+* Rhino backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
 
 # Python
 
@@ -31,8 +31,8 @@
 
 # R
 
-* fastr backend (default)
+* fastr backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
 
 # Ruby
 
-* JRuby backend (default)
+* JRuby backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
