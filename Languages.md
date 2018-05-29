@@ -1,4 +1,4 @@
-In this page, you'll find the exhaustive list of language and backends available in GumtTee. For each backend you will find a status, either:
+In this page, you'll find the exhaustive list of language and backends available in GumTree. For each backend you will find a status, either:
 * ok: backend is working fine
 * error: backend is known to have issues
 * unknown: backend has not received enough testing
@@ -23,6 +23,7 @@ In this page, you'll find the exhaustive list of language and backends available
 ## Java
 
 * JDT backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
+* Spoon backend, see <https://github.com/SpoonLabs/gumtree-spoon-ast-diff/> for how to use it.
 * JavaParser backend ![status](https://img.shields.io/badge/status-unknown-orange.svg)
 * srcML backend ![status](https://img.shields.io/badge/status-ok-green.svg)
 
