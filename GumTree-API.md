@@ -9,6 +9,7 @@ Run.initGenerators();
 String file = "myfile.java";
 TreeContext tc = Generators.getInstance().getTree(file); // retrieve the default generator for the file
 ITree t = tc.getRoot(); // return the root of the tree
+System.out.println(TreeIoUtils.toLisp(tc).toString()); // displays the tree in LISP syntax
 ```
 
 ## Using a specific generator
