@@ -5,13 +5,25 @@ In this page you will find the list and documentation of all GumTree clients.
 Usage: `gumtree webdiff PATH1 PATH2`
 
 Description:
-WebDiff starts a webserver that displays a diff between two files or two directories.
+webdiff starts a webserver that displays a diff between two files or two directories.
 
-Options:
+# SwingDiff 
+
+Usage: `gumtree swingdiff PATH1 PATH2`
+
+Description:
+swingdiff displays the diff between two files using the Swing java UI toolkit.
+
+# Diff 
+
+Usage: `gumtree diff PATH1 PATH2`
+
+Description:
+diff outputs the diff between two files in a textual format.
 
 # Parse
 
 Usage: `gumtree parse PATH`
 
 Description:
-WebDiff outputs the AST contained in the given file, in the JSON format.
+parse outputs the AST contained in the given file.
