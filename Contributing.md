@@ -1,4 +1,4 @@
-We welcome new contributors to GumTree. The process we use is the following:
+We welcome new contributors to GumTree. On this page, we list several information of interest for GumTree's developers.
 
 # Recommended tools
 
