@@ -1,13 +1,8 @@
-We welcome new contributers to GumTree. The process we use is the following:
+We welcome new contributors to GumTree. The process we use is the following:
 
 # Release policy
 
-GumTree is released regularly. The versions number follow the semantic versioning scheme. Each release is associated to a tag in the master branch. Major releases are associated to a name. The current list of releases is:
-- Acacia (v1.0.0)
-- Baobab (v2.0.0)
-- Cedar (v2.1.0)
-
-We will also try to associate a working jar to each release.
+GumTree is released regularly. The versions number follow the semantic versioning scheme. Each release is associated to a tag in the master branch. Releases are associated to a name. The current list of releases is [here](https://github.com/GumTreeDiff/gumtree/releases).
 
 Since we do not currently have enough manpower to maintain multiple stable releases, whenever a new major release is handed-out, the maintenance stops on the previous release.
 
