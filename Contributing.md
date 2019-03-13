@@ -2,7 +2,7 @@ We welcome new contributors to GumTree. On this page, we list several informatio
 
 # Recommended tools
 
-We recommend GumTree developers to use IntelliJ as it is the only IDE we tested that is capable of a smooth integration with our Gradle build chain. To debug gumtree, it is recommended to use the run task with the params property (i.e. `./gradlew run -Pparams="['webdiff', 'v0.java', 'v1.java']"`).
+We recommend GumTree developers to use IntelliJ as it is the only IDE we tested that is capable of a smooth integration with our Gradle build chain. To debug gumtree, it is recommended to use the run task with the params property (i.e. `./gradlew run -Pparams="['webdiff', 'v0.java', 'v1.java']"` or `./gradlew run --args='webdiff v0.java v1.java'`).
 
 # Release policy
 
