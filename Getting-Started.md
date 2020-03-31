@@ -1,6 +1,6 @@
 # Installation
 
-GumTree requires Java 1.8 to run. Also we use Gradle to manage the dependencies and the build of GumTree. We therefore recommend also to have Gradle.
+GumTree requires Java 1.9 to run. Also we use Gradle to manage the dependencies and the build of GumTree. We therefore recommend also to have Gradle.
 
 ## Prerequisites
 
