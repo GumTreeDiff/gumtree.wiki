@@ -24,7 +24,7 @@ In this page, you'll find the exhaustive list of language and backends available
 
 * JDT backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
 * Spoon backend, see <https://github.com/SpoonLabs/gumtree-spoon-ast-diff/> for how to use it.
-* JavaParser backend ![status](https://img.shields.io/badge/status-unknown-orange.svg)
+* JavaParser backend ![status](https://img.shields.io/badge/status-ok-green.svg)
 * srcML backend ![status](https://img.shields.io/badge/status-ok-green.svg)
 
 ## JavaScript
