@@ -19,30 +19,28 @@ String file = "myfile.java";
 ITree tree = new JdtTreeGenerator().generateFromString(file).getRoot();
 ```
 
-# Getting the mappings between two trees
+# Computing the mappings between two trees
 
 ```
 Run.initGenerators();
-String file1 = "file_v0.java";
-String file2 = "file_v1.java";
-ITree src = Generators.getInstance().getTree(file1).getRoot();
-ITree dst = Generators.getInstance().getTree(file2).getRoot();
-Matcher m = Matchers.getInstance().getMatcher(src, dst); // retrieve the default matcher
-m.match();
-m.getMappings(); // return the mapping store
+String srcFile = "file_v0.java";
+String dstFile = "file_v1.java";
+ITree src = Generators.getInstance().getTree(srcFile).getRoot();
+ITree dst = Generators.getInstance().getTree(dstFile).getRoot();
+Matcher defaultMatcher = Matchers.getInstance().getMatcher();
+MappingStore mappings = defaultMatcher.match(src, dst);
 ```
 
-# Computing the actions between two trees
+# Computing the edit script between two trees
 
 ```
 Run.initGenerators();
-String file1 = "file_v0.java";
-String file2 = "file_v1.java";
-ITree src = Generators.getInstance().getTree(file1).getRoot();
-ITree dst = Generators.getInstance().getTree(file2).getRoot();
-Matcher m = Matchers.getInstance().getMatcher(src, dst); // retrieve the default matcher
-m.match();
-ActionGenerator g = new ActionGenerator(src, dst, m.getMappings());
-g.generate();
-List<Action> actions = g.getActions(); // return the actions
+String srcFile = "file_v0.java";
+String dstFile = "file_v1.java";
+ITree src = Generators.getInstance().getTree(srcFile).getRoot();
+ITree dst = Generators.getInstance().getTree(dstFile).getRoot();
+Matcher defaultMatcher = Matchers.getInstance().getMatcher();
+MappingStore mappings = defaultMatcher.match(src, dst);
+EditScriptGenerator editScriptGenerator = new SimplifiedChawatheScriptGenerator();
+EditScript actions = editScriptGenerator.computeActions(mappings);
 ```
