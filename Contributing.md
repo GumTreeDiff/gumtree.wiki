@@ -27,6 +27,10 @@ Since we do not currently have enough manpower to maintain multiple stable relea
 
 GumTree has strict coding style policies. There are enforced using checkstyle. To check if you code is compliant, use the command `gradle check`.
 
+# Commit messages
+
+Commit messages should follow the [conventional commit](https://www.conventionalcommits.org/en/v1.0.0/) specification.
+
 # Preparing a new release
 
 First, it is required to update the version number in the pom of all modules, using the following commands. The version used to the release should not have a trailing `-SNAPSHOT`. The version has to be edited in the root `build.gradle` file.
