@@ -29,24 +29,16 @@ GumTree has strict coding style policies. There are enforced using checkstyle. T
 
 # Commit messages
 
-Commit messages should follow the [conventional commit](https://www.conventionalcommits.org/en/v1.0.0/) specification.
+Commit messages should follow the [conventional commit](https://www.conventionalcommits.org/en/v1.0.0/) specification. In addition, we have implemented a set of additional keywords that can have an effect on the continuous integration (CI) process:
+
+- `[no ci]`: skips the CI
+- `[snapshot]`: deploys a snapshot maven package corresponding to the commit
 
 # Preparing a new release
 
-First, it is required to update the version number in the pom of all modules, using the following commands. The version used to the release should not have a trailing `-SNAPSHOT`. The version has to be edited in the root `build.gradle` file.
+Releasing a snapshot is as hard as putting `[snapshot]` in the commit message. You can also use `./gradlew publish` manually.
 
-```
-git checkout master
-git merge develop
-gradle build -Pmvn
-gradle uploadArchives -Pmvn
-```
-
-Once the artifacts are released, checkout the `develop` branch and set a new version number, that ends with `-SNAPSHOT` in the root `build.gradle` file.
-
-# Auto-release
-
-To deploy automatically on GitHub release, just merge develop on the master branch and create a tag. Then push to the origin repository, and Travis will take care of deploying.
+To release a real release, you have to first merge `develop` into `master`, then choose a version number (of course without a trailing `-SNAPSHOT`), and change it in the `build.gradle` file. The best is to do all that in the merge commit. Then commit the changes and tag them with the version number. Finally, performs a new commit in `develop` to place a new version number. Don't forget to push the tag to have the CI deploying the release.
 
 ```
 git checkout master
