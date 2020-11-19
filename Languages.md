@@ -5,31 +5,31 @@ In this page, you'll find the exhaustive list of language and backends available
 
 ## C
 
-* cgum backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
-* srcML backend ![status](https://img.shields.io/badge/status-ok-green.svg)
+* **c-cocci**: gum backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
+* **c-srcml**: srcML backend ![status](https://img.shields.io/badge/status-ok-green.svg)
 
 ## C++
 
-* srcML backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
+* **cpp-srcml**: srcML backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
 
 ## C#
 
-* srcML backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
+* **cs-srcml**: srcML backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
 
 ## CSS
 
-* phcss (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
+* **css-phcss**: phcss (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
 
 ## Java
 
-* JDT backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
+* **java-jdt**: JDT backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
 * Spoon backend, see <https://github.com/SpoonLabs/gumtree-spoon-ast-diff/> for how to use it.
-* JavaParser backend ![status](https://img.shields.io/badge/status-ok-green.svg)
-* srcML backend ![status](https://img.shields.io/badge/status-ok-green.svg)
+* **java-javaparser**: JavaParser backend ![status](https://img.shields.io/badge/status-ok-green.svg)
+* **java-srcml**: srcML backend ![status](https://img.shields.io/badge/status-ok-green.svg)
 
 ## JavaScript
 
-* Rhino backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
+* **js-rhino**: Rhino backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
 
 ## Matlab
 
@@ -37,21 +37,21 @@ In this page, you'll find the exhaustive list of language and backends available
 
 ## PHP
 
-* antlr backend (default) ![status](https://img.shields.io/badge/status-error-red.svg)
+* **php-antlr**: antlr backend (default) ![status](https://img.shields.io/badge/status-error-red.svg)
 
 ## Python
 
-* pythonparser backend (default) ![status](https://img.shields.io/badge/status-error-red.svg)
+* **python-pythonparser**: pythonparser backend (default) ![status](https://img.shields.io/badge/status-error-red.svg)
 
 ## R
 
-* fastr backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
+* **r-antlr**: fastr backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
 
 ## Ruby
 
-* JRuby backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
+* **ruby-jruby**: JRuby backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
 
 ## XML
 
-* antlr backend (default) ![status](https://img.shields.io/badge/status-error-red.svg)
+* **xml-antlr**: antlr backend (default) ![status](https://img.shields.io/badge/status-error-red.svg)
 * sax backend ![status](https://img.shields.io/badge/status-error-red.svg)
