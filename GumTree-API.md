@@ -8,7 +8,7 @@ It is possible to process source code file directly from the Java code. To use t
 Run.initGenerators();
 String file = "myfile.java";
 TreeContext tc = Generators.getInstance().getTree(file); // retrieve the default generator for the file
-ITree t = tc.getRoot(); // return the root of the tree
+Tree t = tc.getRoot(); // return the root of the tree
 System.out.println(TreeIoUtils.toLisp(tc).toString()); // displays the tree in LISP syntax
 ```
 
@@ -16,7 +16,7 @@ System.out.println(TreeIoUtils.toLisp(tc).toString()); // displays the tree in L
 
 ```
 String file = "myfile.java";
-ITree tree = new JdtTreeGenerator().generateFromString(file).getRoot();
+Tree tree = new JdtTreeGenerator().generateFromString(file).getRoot();
 ```
 
 # Computing the mappings between two trees
@@ -25,8 +25,8 @@ ITree tree = new JdtTreeGenerator().generateFromString(file).getRoot();
 Run.initGenerators();
 String srcFile = "file_v0.java";
 String dstFile = "file_v1.java";
-ITree src = Generators.getInstance().getTree(srcFile).getRoot();
-ITree dst = Generators.getInstance().getTree(dstFile).getRoot();
+Tree src = Generators.getInstance().getTree(srcFile).getRoot();
+Tree dst = Generators.getInstance().getTree(dstFile).getRoot();
 Matcher defaultMatcher = Matchers.getInstance().getMatcher();
 MappingStore mappings = defaultMatcher.match(src, dst);
 ```
@@ -37,8 +37,8 @@ MappingStore mappings = defaultMatcher.match(src, dst);
 Run.initGenerators();
 String srcFile = "file_v0.java";
 String dstFile = "file_v1.java";
-ITree src = Generators.getInstance().getTree(srcFile).getRoot();
-ITree dst = Generators.getInstance().getTree(dstFile).getRoot();
+Tree src = Generators.getInstance().getTree(srcFile).getRoot();
+Tree dst = Generators.getInstance().getTree(dstFile).getRoot();
 Matcher defaultMatcher = Matchers.getInstance().getMatcher();
 MappingStore mappings = defaultMatcher.match(src, dst);
 EditScriptGenerator editScriptGenerator = new SimplifiedChawatheScriptGenerator();
