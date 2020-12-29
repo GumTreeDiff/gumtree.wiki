@@ -16,7 +16,7 @@ System.out.println(TreeIoUtils.toLisp(tc).toString()); // displays the tree in L
 
 ```
 String file = "myfile.java";
-Tree tree = new JdtTreeGenerator().generateFromString(file).getRoot();
+Tree tree = new JdtTreeGenerator().generateFrom().file(file).getRoot();
 ```
 
 # Computing the mappings between two trees
