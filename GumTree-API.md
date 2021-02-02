@@ -5,10 +5,11 @@ You can use GumTree directly from Java code. Here are some examples (it should c
 ## Using the generator registry
 
 ```
-Run.initGenerators();
+Run.initGenerators(); // registers the available parsers
 String file = "myfile.java";
-TreeContext tc = Generators.getInstance().getTree(file); // retrieve the default generator for the file
-Tree t = tc.getRoot(); // return the root of the tree
+TreeContext tc = Generators.getInstance().getTree(file); // retrieves and applies the default parser for the file 
+Tree t = tc.getRoot(); // retrieves the root of the tree
+System.out.println(t.toTreeString()); // displays the tree in our ad-hoc format
 System.out.println(TreeIoUtils.toLisp(tc).toString()); // displays the tree in LISP syntax
 ```
 
@@ -16,31 +17,31 @@ System.out.println(TreeIoUtils.toLisp(tc).toString()); // displays the tree in L
 
 ```
 String file = "myfile.java";
-Tree tree = new JdtTreeGenerator().generateFrom().file(file).getRoot();
+Tree tree = new JdtTreeGenerator().generateFrom().file(file).getRoot(); // instantiates and applies the JDT generator
 ```
 
 # Computing the mappings between two trees
 
 ```
-Run.initGenerators();
+Run.initGenerators(); // registers the available parsers
 String srcFile = "file_v0.java";
 String dstFile = "file_v1.java";
-Tree src = Generators.getInstance().getTree(srcFile).getRoot();
-Tree dst = Generators.getInstance().getTree(dstFile).getRoot();
-Matcher defaultMatcher = Matchers.getInstance().getMatcher();
-MappingStore mappings = defaultMatcher.match(src, dst);
+Tree src = Generators.getInstance().getTree(srcFile).getRoot(); // retrieves and applies the default parser for the file 
+Tree dst = Generators.getInstance().getTree(dstFile).getRoot(); // retrieves and applies the default parser for the file 
+Matcher defaultMatcher = Matchers.getInstance().getMatcher(); // retrieves the default matcher
+MappingStore mappings = defaultMatcher.match(src, dst); // computes the mappings between the trees
 ```
 
 # Computing the edit script between two trees
 
 ```
-Run.initGenerators();
+Run.initGenerators(); // registers the available parsers
 String srcFile = "file_v0.java";
 String dstFile = "file_v1.java";
-Tree src = Generators.getInstance().getTree(srcFile).getRoot();
-Tree dst = Generators.getInstance().getTree(dstFile).getRoot();
-Matcher defaultMatcher = Matchers.getInstance().getMatcher();
-MappingStore mappings = defaultMatcher.match(src, dst);
-EditScriptGenerator editScriptGenerator = new SimplifiedChawatheScriptGenerator();
-EditScript actions = editScriptGenerator.computeActions(mappings);
+Tree src = Generators.getInstance().getTree(srcFile).getRoot(); // retrieves and applies the default parser for the file 
+Tree dst = Generators.getInstance().getTree(dstFile).getRoot(); // retrieves and applies the default parser for the file 
+Matcher defaultMatcher = Matchers.getInstance().getMatcher(); // retrieves the default matcher
+MappingStore mappings = defaultMatcher.match(src, dst); // computes the mappings between the trees
+EditScriptGenerator editScriptGenerator = new SimplifiedChawatheScriptGenerator(); // instantiates the simplified Chawathe script generator
+EditScript actions = editScriptGenerator.computeActions(mappings); // computes the edit script
 ```
