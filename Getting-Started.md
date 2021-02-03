@@ -35,6 +35,8 @@ You will have a `zip` distribution of GumTree in the `dist/build/distributions` 
 
 GumTree's Maven modules are available on GitHub packages (see [here](https://docs.github.com/en/free-pro-team@latest/packages/guides/configuring-apache-maven-for-use-with-github-packages) to see how to configure it).
 
+Note that there some outdated packages on Maven central, but we are not planning on updating them as we are now using GitHub packages for our the distribution of our Maven package.
+
 ## From Docker
 
 You can use our docker image. Follow [our instructions](https://github.com/GumTreeDiff/gumtree/tree/develop/docker).
