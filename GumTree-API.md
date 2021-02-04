@@ -7,7 +7,7 @@ You can use GumTree directly from Java code. Here are some examples (it should c
 ```
 Run.initGenerators(); // registers the available parsers
 String file = "myfile.java";
-TreeContext tc = Generators.getInstance().getTree(file); // retrieves and applies the default parser for the file 
+TreeContext tc = TreeGenerators.getInstance().getTree(file); // retrieves and applies the default parser for the file 
 Tree t = tc.getRoot(); // retrieves the root of the tree
 System.out.println(t.toTreeString()); // displays the tree in our ad-hoc format
 System.out.println(TreeIoUtils.toLisp(tc).toString()); // displays the tree in LISP syntax
@@ -26,8 +26,8 @@ Tree tree = new JdtTreeGenerator().generateFrom().file(file).getRoot(); // insta
 Run.initGenerators(); // registers the available parsers
 String srcFile = "file_v0.java";
 String dstFile = "file_v1.java";
-Tree src = Generators.getInstance().getTree(srcFile).getRoot(); // retrieves and applies the default parser for the file 
-Tree dst = Generators.getInstance().getTree(dstFile).getRoot(); // retrieves and applies the default parser for the file 
+Tree src = TreeGenerators.getInstance().getTree(srcFile).getRoot(); // retrieves and applies the default parser for the file 
+Tree dst = TreeGenerators.getInstance().getTree(dstFile).getRoot(); // retrieves and applies the default parser for the file 
 Matcher defaultMatcher = Matchers.getInstance().getMatcher(); // retrieves the default matcher
 MappingStore mappings = defaultMatcher.match(src, dst); // computes the mappings between the trees
 ```
@@ -38,8 +38,8 @@ MappingStore mappings = defaultMatcher.match(src, dst); // computes the mappings
 Run.initGenerators(); // registers the available parsers
 String srcFile = "file_v0.java";
 String dstFile = "file_v1.java";
-Tree src = Generators.getInstance().getTree(srcFile).getRoot(); // retrieves and applies the default parser for the file 
-Tree dst = Generators.getInstance().getTree(dstFile).getRoot(); // retrieves and applies the default parser for the file 
+Tree src = TreeGenerators.getInstance().getTree(srcFile).getRoot(); // retrieves and applies the default parser for the file 
+Tree dst = TreeGenerators.getInstance().getTree(dstFile).getRoot(); // retrieves and applies the default parser for the file 
 Matcher defaultMatcher = Matchers.getInstance().getMatcher(); // retrieves the default matcher
 MappingStore mappings = defaultMatcher.match(src, dst); // computes the mappings between the trees
 EditScriptGenerator editScriptGenerator = new SimplifiedChawatheScriptGenerator(); // instantiates the simplified Chawathe script generator
