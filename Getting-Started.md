@@ -31,11 +31,55 @@ You will have a `zip` distribution of GumTree in the `dist/build/distributions` 
 1. Instead of `./gradlew build -x test`, run `gradlew.bat build -x test`
 2. If you get an `The input line is too long. The syntax of the command is incorrect.` error when trying to run `gumtree.bat`, then you've just bumped into [a Gradle issue](https://github.com/GumTreeDiff/gumtree/issues/72), see comments from there for possible workarounds.
 
-## From maven
+## From Gradle
+
+1. Create a personal access token at least with the `read:packages` scope (see [here](https://docs.github.com/en/packages/learn-github-packages/about-github-packages#authenticating-to-github-packages) for details) as the credential, suppose that your username is `<USERNAME>`, and the token is `<TOKEN>`.
+
+2. Choose one of the following ways to store the credential:
+
+- Create a `gradle.properties` file under the root folder of your project (and add `gradle.properties` in `.gitignore`), with the following content:
+```
+gpr.user=<USERNAME>
+gpr.token=<TOKEN>
+```
+- Config system environment with command lines, e.g. for Linux/macOS:
+
+```
+export USERNAME=<USERNAME>
+export TOKEN=<TOKEN>
+```
+
+3. Add the Github Packages Registry with authentication in `build.gradle`:
+
+```
+repositories {
+    mavenCentral()
+
+    maven {
+        name = "GitHubPackages"
+        url = uri("https://maven.pkg.github.com/GumTreeDiff/gumtree")
+        credentials {
+            username = project.findProperty("gpr.user") ?: System.getenv("USERNAME")
+            password = project.findProperty("gpr.token") ?: System.getenv("TOKEN")
+        }
+    }
+}
+```
+4. Add the dependency to gumtree modules as needed in `build.gradle`, e.g.:
+
+```
+dependencies {
+    implementation 'com.github.gumtreediff:core:3.0.0-beta2'
+    implementation 'com.github.gumtreediff:gen.antlr3:3.0.0-beta2'
+    implementation 'com.github.gumtreediff:gen.antlr3-xml:3.0.0-beta2'
+}
+```
+
+## From Maven
 
 GumTree's Maven modules are available on GitHub packages (see [here](https://docs.github.com/en/free-pro-team@latest/packages/guides/configuring-apache-maven-for-use-with-github-packages) to see how to configure it).
 
-Note that there some outdated packages on Maven central, but we are not planning on updating them as we are now using GitHub packages for our the distribution of our Maven package.
+Note that there some outdated packages on Maven central, but we are not planning on updating them as we are now using GitHub packages for the distribution of our Maven package.
 
 ## From Docker
 
