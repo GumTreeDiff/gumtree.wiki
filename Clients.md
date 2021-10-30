@@ -14,12 +14,12 @@ Usage: `gumtree swingdiff PATH1 PATH2`
 Description:
 swingdiff displays the diff between two files using the Swing java UI toolkit.
 
-# Diff 
+# TextDiff 
 
-Usage: `gumtree diff PATH1 PATH2`
+Usage: `gumtree textdiff PATH1 PATH2`
 
 Description:
-diff outputs the diff between two files in a textual format.
+textdiff outputs the diff between two files in a textual format.
 
 # Parse
 
