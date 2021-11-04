@@ -77,64 +77,15 @@ dependencies {
 
 ## From Maven
 
-> GumTree's Maven modules are available on GitHub packages (see [here](https://docs.github.com/en/free-pro-team@latest/packages/guides/configuring-apache-maven-for-use-with-github-packages) to see how to configure it).
-
-> Note that there some outdated packages on Maven central, but we are not planning on updating them as we are now using GitHub packages for the distribution of our Maven package.
-
-1. Create a personal access token at least with the `read:packages` scope (see [here](https://docs.github.com/en/packages/learn-github-packages/about-github-packages#authenticating-to-github-packages) for details) as the credential, suppose that your username is `<USERNAME>`, and the token is `<TOKEN>`.
-
-2. Add Github Packages Registry with authentication in `~/.m2/settings.xml`, or create one if it doesn't exist:
-
-```xml
-<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
-          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-          xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0
-                      http://maven.apache.org/xsd/settings-1.0.0.xsd">
-
-    <activeProfiles>
-        <activeProfile>github</activeProfile>
-    </activeProfiles>
-
-    <profiles>
-        <profile>
-            <id>github</id>
-            <repositories>
-                <repository>
-                    <id>central</id>
-                    <url>https://repo1.maven.org/maven2</url>
-                </repository>
-                <repository>
-                    <id>github</id>
-                    <url>https://maven.pkg.github.com/GumTreeDiff/gumtree</url>
-                    <snapshots>
-                        <enabled>true</enabled>
-                    </snapshots>
-                </repository>
-            </repositories>
-        </profile>
-    </profiles>
-
-    <servers>
-        <server>
-            <id>github</id>
-            <username><USERNAME></username>
-            <password><TOKEN></password>
-        </server>
-    </servers>
-</settings>
-```
-
-3. Add the dependency to gumtree modules as needed in `pom.xml`, e.g.:
+GumTree's Maven modules are available on [Maven Central](https://search.maven.org/search?q=com.github.gumtreediff). Just add the dependency to gumtree modules as needed in `pom.xml`, e.g.:
 
 ```xml
     <dependency>
       <groupId>com.github.gumtreediff</groupId>
       <artifactId>core</artifactId>
-      <version>3.0.0-beta2</version>
+      <version>3.0.0</version>
     </dependency>
 ```
-
-See all available modules and corresponding dependency entry [here](https://github.com/orgs/GumTreeDiff/packages?repo_name=gumtree).
 
 ## From Docker
 
