@@ -31,51 +31,7 @@ You will have a `zip` distribution of GumTree in the `dist/build/distributions` 
 1. Instead of `./gradlew build -x test`, run `gradlew.bat build -x test`
 2. If you get an `The input line is too long. The syntax of the command is incorrect.` error when trying to run `gumtree.bat`, then you've just bumped into [a Gradle issue](https://github.com/GumTreeDiff/gumtree/issues/72), see comments from there for possible workarounds.
 
-## From Gradle
-
-1. Create a personal access token at least with the `read:packages` scope (see [here](https://docs.github.com/en/packages/learn-github-packages/about-github-packages#authenticating-to-github-packages) for details) as the credential, suppose that your username is `<USERNAME>`, and the token is `<TOKEN>`.
-
-2. Choose one of the following ways to store the credential:
-
-- Create a `gradle.properties` file under the root folder of your project (and add `gradle.properties` in `.gitignore`), with the following content:
-```
-gpr.user=<USERNAME>
-gpr.token=<TOKEN>
-```
-- Config system environment with command lines, e.g. for Linux/macOS:
-
-```
-export USERNAME=<USERNAME>
-export TOKEN=<TOKEN>
-```
-
-3. Add the Github Packages Registry with authentication in `build.gradle`:
-
-```groovy
-repositories {
-    mavenCentral()
-
-    maven {
-        name = "GitHubPackages"
-        url = uri("https://maven.pkg.github.com/GumTreeDiff/gumtree")
-        credentials {
-            username = project.findProperty("gpr.user") ?: System.getenv("USERNAME")
-            password = project.findProperty("gpr.token") ?: System.getenv("TOKEN")
-        }
-    }
-}
-```
-4. Add the dependency to gumtree modules as needed in `build.gradle`, e.g.:
-
-```groovy
-dependencies {
-    implementation 'com.github.gumtreediff:core:3.0.0-beta2'
-    implementation 'com.github.gumtreediff:gen.antlr3:3.0.0-beta2'
-    implementation 'com.github.gumtreediff:gen.antlr3-xml:3.0.0-beta2'
-}
-```
-
-## From Maven
+## From Maven/Gradle
 
 GumTree's Maven modules are available on [Maven Central](https://search.maven.org/search?q=com.github.gumtreediff). Just add the dependency to gumtree modules as needed in `pom.xml`, e.g.:
 
@@ -85,6 +41,14 @@ GumTree's Maven modules are available on [Maven Central](https://search.maven.or
       <artifactId>core</artifactId>
       <version>3.0.0</version>
     </dependency>
+```
+
+If you are on gradle, declare your dependencies this way
+
+```groovy
+dependencies {
+    implementation 'com.github.gumtreediff:core:3.0.0'
+}
 ```
 
 ## From Docker
