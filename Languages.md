@@ -32,10 +32,6 @@ In this page, you'll find the exhaustive list of language and backends available
 * **js-rhino**: Rhino backend ![status](https://img.shields.io/badge/status-ok-green.svg)
 * **js-acorn**: Acorn backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
 
-## Matlab
-
-* antlr backend ![status](https://img.shields.io/badge/status-error-red.svg)
-
 ## PHP
 
 * **php-antlr**: antlr backend (default) ![status](https://img.shields.io/badge/status-error-red.svg)
@@ -55,4 +51,3 @@ In this page, you'll find the exhaustive list of language and backends available
 ## XML
 
 * **xml-antlr**: antlr backend (default) ![status](https://img.shields.io/badge/status-error-red.svg)
-* sax backend ![status](https://img.shields.io/badge/status-error-red.svg)
