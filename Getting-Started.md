@@ -7,6 +7,7 @@ GumTree requires Java 11 to run. Also we use Gradle to manage the dependencies a
 * You have to install [srcML](http://www.srcml.org/) if you want to diff C++ and C# code
 * You have to install [cgum](https://github.com/GumTreeDiff/cgum) if you want to diff C code
 * You have to install [pythonparser](https://github.com/GumTreeDiff/pythonparser) to diff Python code
+* You have to install [jsparser](https://github.com/GumTreeDiff/jsparser) to diff JS code
 
 All external tools have to be available in your system's path.
 
