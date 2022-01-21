@@ -29,7 +29,8 @@ In this page, you'll find the exhaustive list of language and backends available
 
 ## JavaScript
 
-* **js-rhino**: Rhino backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
+* **js-rhino**: Rhino backend ![status](https://img.shields.io/badge/status-ok-green.svg)
+* **js-acorn**: Acorn backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
 
 ## Matlab
 
@@ -41,7 +42,7 @@ In this page, you'll find the exhaustive list of language and backends available
 
 ## Python
 
-* **python-pythonparser**: pythonparser backend (default) ![status](https://img.shields.io/badge/status-error-red.svg)
+* **python-pythonparser**: pythonparser backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
 
 ## R
 
