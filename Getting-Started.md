@@ -22,15 +22,14 @@ You can build GumTree with the following commands:
 ```
 git clone https://github.com/GumTreeDiff/gumtree.git
 cd gumtree
-./gradlew build -x test
+./gradlew build
 ```
 
 You will have a `zip` distribution of GumTree in the `dist/build/distributions` folder. The `gumtree` binary is located in the `bin` folder contained in this archive.
 
 ### Windows notes
 
-1. Instead of `./gradlew build -x test`, run `gradlew.bat build -x test`
-2. If you get an `The input line is too long. The syntax of the command is incorrect.` error when trying to run `gumtree.bat`, then you've just bumped into [a Gradle issue](https://github.com/GumTreeDiff/gumtree/issues/72), see comments from there for possible workarounds.
+1. Instead of `./gradlew build`, run `gradlew.bat build`
 
 ## From Maven/Gradle
 
