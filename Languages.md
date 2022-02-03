@@ -1,53 +1,65 @@
 In this page, you'll find the exhaustive list of language and backends available in GumTree. For each backend you will find a status, either:
-* ok: backend is working fine
-* error: backend is known to have issues
-* unknown: backend has not received enough testing
+* ![status](https://img.shields.io/badge/status-stable-green) backend is working fine
+* ![status](https://img.shields.io/badge/status-testing-blue) backend is not battle tested
+* ![status](https://img.shields.io/badge/status-error-red) backend is known to have issues
 
 ## C
 
-* **c-cocci**: gum backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
-* **c-srcml**: srcML backend ![status](https://img.shields.io/badge/status-ok-green.svg)
+* **c-cocci**: gum backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+* **c-srcml**: srcML backend ![status](https://img.shields.io/badge/status-testing-blue)
+* **c-treesitter**: srcML backend ![status](https://img.shields.io/badge/status-testing-blue)
 
 ## C++
 
-* **cpp-srcml**: srcML backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
+* **cpp-srcml**: srcML backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
 
 ## C#
 
-* **cs-srcml**: srcML backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
+* **cs-srcml**: srcML backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
 
 ## CSS
 
-* **css-phcss**: phcss (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
+* **css-phcss**: phcss (default) ![status](https://img.shields.io/badge/status-stable-green)
 
 ## Java
 
-* **java-jdt**: JDT backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
+* **java-jdt**: JDT backend (default) ![status](https://img.shields.io/badge/status-stable-green)
 * Spoon backend, see <https://github.com/SpoonLabs/gumtree-spoon-ast-diff/> for how to use it.
-* **java-javaparser**: JavaParser backend ![status](https://img.shields.io/badge/status-ok-green.svg)
-* **java-srcml**: srcML backend ![status](https://img.shields.io/badge/status-ok-green.svg)
+* **java-javaparser**: JavaParser backend ![status](https://img.shields.io/badge/status-stable-green)
+* **java-srcml**: srcML backend ![status](https://img.shields.io/badge/status-testing-blue)
 
 ## JavaScript
 
-* **js-rhino**: Rhino backend ![status](https://img.shields.io/badge/status-ok-green.svg)
-* **js-acorn**: Acorn backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
+* **js-rhino**: Rhino backend ![status](https://img.shields.io/badge/status-error-red) (the parser is stuck on old JS versions)
+* **js-acorn**: Acorn backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+
+## Ocaml
+
+* **ocaml-treesitter**: tree-sitter backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
 
 ## PHP
 
-* **php-antlr**: antlr backend (default) ![status](https://img.shields.io/badge/status-error-red.svg)
+* **php-antlr**: antlr backend ![status](https://img.shields.io/badge/status-error-red)
+* **php-treesitter**: tree-sitter backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
 
 ## Python
 
-* **python-pythonparser**: pythonparser backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
+* **python-pythonparser**: pythonparser backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+* **python-treesitter**: tree-sitter backend  ![status](https://img.shields.io/badge/status-testing-blue)
 
 ## R
 
-* **r-antlr**: fastr backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
+* **r-antlr**: fastr backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+* **r-treesitter**: tree-sitter backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
 
 ## Ruby
 
-* **ruby-jruby**: JRuby backend (default) ![status](https://img.shields.io/badge/status-ok-green.svg)
+* **ruby-jruby**: JRuby backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+
+## TypeScript
+
+* **ts-treesitter**: tree-sitter backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
 
 ## XML
 
-* **xml-antlr**: antlr backend (default) ![status](https://img.shields.io/badge/status-error-red.svg)
+* **xml-antlr**: antlr backend (default) ![status](https://img.shields.io/badge/status-error-red)
