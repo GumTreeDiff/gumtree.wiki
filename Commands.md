@@ -52,7 +52,7 @@ Here are the commands related to diffing source code files.
 `gumtree textdiff PATH1 PATH2`
 
 ### Description
-`textdiff outputs the diff between two files in a textual format.
+`textdiff` outputs the diff between two files in a textual format.
 
 ### Arguments
 - `PATH1` the source path, must be a file.
