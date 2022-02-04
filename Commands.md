@@ -1,5 +1,11 @@
 In this page you will find the list and documentation of all GumTree commands.
 
+# Overriding properties
+
+GumTree use some system properties. Their values can be overridden by using an option flag directly on the top-level `gumtree` command, as such:
+
+`gumtree -C PROPERTY VALUE`
+
 # Diff commands
 
 Here are the commands related to diffing source code files.
