@@ -7,7 +7,7 @@ In this page, you'll find the exhaustive list of language and backends available
 
 * **c-cocci**: gum backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
 * **c-srcml**: srcML backend ![status](https://img.shields.io/badge/status-testing-blue)
-* **c-treesitter**: srcML backend ![status](https://img.shields.io/badge/status-testing-blue)
+* **c-treesitter**: tree-sitter backend ![status](https://img.shields.io/badge/status-testing-blue)
 
 ## C++
 
@@ -15,7 +15,8 @@ In this page, you'll find the exhaustive list of language and backends available
 
 ## C#
 
-* **cs-srcml**: srcML backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+* **cs-treesitter**: tree-sitter backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+* **cs-srcml**: srcML backend ![status](https://img.shields.io/badge/status-testing-blue)
 
 ## CSS
 
@@ -27,11 +28,13 @@ In this page, you'll find the exhaustive list of language and backends available
 * Spoon backend, see <https://github.com/SpoonLabs/gumtree-spoon-ast-diff/> for how to use it.
 * **java-javaparser**: JavaParser backend ![status](https://img.shields.io/badge/status-stable-green)
 * **java-srcml**: srcML backend ![status](https://img.shields.io/badge/status-testing-blue)
+* **java-treesitter**: tree-sitter backend ![status](https://img.shields.io/badge/status-testing-blue)
 
 ## JavaScript
 
-* **js-rhino**: Rhino backend ![status](https://img.shields.io/badge/status-error-red) (the parser is stuck on old JS versions)
 * **js-acorn**: Acorn backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+* **js-treesitter**: Acorn backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+* **js-rhino**: Rhino backend ![status](https://img.shields.io/badge/status-error-red) (the parser is stuck on old JS versions)
 
 ## Ocaml
 
@@ -55,6 +58,7 @@ In this page, you'll find the exhaustive list of language and backends available
 ## Ruby
 
 * **ruby-jruby**: JRuby backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+* **ruby-treesitter**: JRuby backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
 
 ## TypeScript
 
