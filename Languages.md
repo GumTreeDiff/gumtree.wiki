@@ -60,6 +60,10 @@ In this page, you'll find the exhaustive list of language and backends available
 * **ruby-jruby**: JRuby backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
 * **ruby-treesitter**: JRuby backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
 
+## Rust
+
+* **rust-treesitter**: JRuby backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+
 ## TypeScript
 
 * **ts-treesitter**: tree-sitter backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
