@@ -68,6 +68,10 @@ In this page, you'll find the exhaustive list of language and backends available
 
 * **ts-treesitter**: tree-sitter backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
 
+## YAML
+
+* **yaml-snakeyaml**: SnakeYAML backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+
 ## XML
 
 * **xml-antlr**: antlr backend (default) ![status](https://img.shields.io/badge/status-error-red)
