@@ -33,7 +33,7 @@ In this page, you'll find the exhaustive list of language and backends available
 ## JavaScript
 
 * **js-acorn**: Acorn backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
-* **js-treesitter**: Acorn backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+* **js-treesitter**: tree-sitter backend ![status](https://img.shields.io/badge/status-testing-blue)
 * **js-rhino**: Rhino backend ![status](https://img.shields.io/badge/status-error-red) (the parser is stuck on old JS versions)
 
 ## Ocaml
@@ -53,16 +53,16 @@ In this page, you'll find the exhaustive list of language and backends available
 ## R
 
 * **r-antlr**: fastr backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
-* **r-treesitter**: tree-sitter backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+* **r-treesitter**: tree-sitter backend ![status](https://img.shields.io/badge/status-testing-blue)
 
 ## Ruby
 
 * **ruby-jruby**: JRuby backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
-* **ruby-treesitter**: JRuby backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+* **ruby-treesitter**: tree-sitter backend ![status](https://img.shields.io/badge/status-testing-blue)
 
 ## Rust
 
-* **rust-treesitter**: JRuby backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+* **rust-treesitter**: tree-sitter backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
 
 ## TypeScript
 
