@@ -22,6 +22,10 @@ In this page, you'll find the exhaustive list of language and backends available
 
 * **css-phcss**: phcss (default) ![status](https://img.shields.io/badge/status-stable-green)
 
+## Go
+
+* **go-treesitter**: tree-sitter backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+
 ## Java
 
 * **java-jdt**: JDT backend (default) ![status](https://img.shields.io/badge/status-stable-green)
