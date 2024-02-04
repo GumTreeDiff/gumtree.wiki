@@ -8,7 +8,7 @@ To use GumTree within git you can use the following command :
 
 You can also set gumtree as the default external diff tool by adding this content in `~/.gitconfig` : 
 
-```
+```properties
 [diff]
 tool = gumtree
 
@@ -17,3 +17,12 @@ cmd = gumtree webdiff $LOCAL $REMOTE
 ```
 
 and then use `git difftool -d`.
+
+You can also integrate our Docker container with git:
+
+```properties
+[diff]
+tool = gumtree
+[difftool "gumtree"]
+cmd = docker run --rm --no-symlinks -v $LOCAL:/diff/left -v $REMOTE:/diff/right -p 4567:4567 gumtreediff/gumtree webdiff left/ right/
+```
