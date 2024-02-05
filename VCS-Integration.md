@@ -18,7 +18,7 @@ cmd = gumtree webdiff $LOCAL $REMOTE
 
 and then use `git difftool -d`.
 
-You can also integrate our Docker container with git:
+You can also integrate our Docker container with git, see more information on the [README](https://github.com/GumTreeDiff/gumtree/tree/main/docker#user-content-git-integration) of our Dockerfile.
 
 ```properties
 [diff]
