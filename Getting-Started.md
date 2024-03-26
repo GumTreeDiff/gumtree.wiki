@@ -1,21 +1,22 @@
 # Installation
 
-GumTree requires Java 11 to run. Also we use Gradle to manage the dependencies and the build of GumTree. We therefore recommend also to have Gradle.
+GumTree requires Java 17 to run.
 
 ## Prerequisites
 
-* You have to install [srcML](http://www.srcml.org/) if you want to diff C++ and C# code
-* You have to install [cgum](https://github.com/GumTreeDiff/cgum) if you want to diff C code
-* You have to install [pythonparser](https://github.com/GumTreeDiff/pythonparser) to diff Python code
-* You have to install [jsparser](https://github.com/GumTreeDiff/jsparser) to diff JS code
+* You have to install [srcML](http://www.srcml.org/) to enable the srcML backend
+* You have to install [cgum](https://github.com/GumTreeDiff/cgum) to enable the Coccinelle backend
+* You have to install [pythonparser](https://github.com/GumTreeDiff/pythonparser) to enable the Parso backend
+* You have to install [jsparser](https://github.com/GumTreeDiff/jsparser) to enable the Acorn backend
+* You have to install [tree-sitter-parser](https://github.com/GumTreeDiff/tree-sitter-parser) to enable the tree-sitter backend
 
-All external tools have to be available in your system's path.
+All these external tools have to be available in your system's path.
 
-## From a release
+## Install from a release
 
 You can download a release of GumTree directly on [GitHub](https://github.com/GumTreeDiff/gumtree/releases). Unzip the file and you will find gumtree's binaries in the `bin` folder.
 
-## From the sources
+## Install from the sources
 
 You can build GumTree with the following commands: 
 
@@ -31,7 +32,7 @@ You will have a `zip` distribution of GumTree in the `dist/build/distributions` 
 
 1. Instead of `./gradlew build`, run `gradlew.bat build`
 
-## From Maven/Gradle
+## Install from Maven/Gradle
 
 GumTree's Maven modules are available on [Maven Central](https://search.maven.org/search?q=com.github.gumtreediff). Just add the dependency to gumtree modules as needed in `pom.xml`, e.g.:
 
@@ -51,7 +52,7 @@ dependencies {
 }
 ```
 
-## From Docker
+## Install from Docker
 
 You can use our docker image. Follow [our instructions](https://github.com/GumTreeDiff/gumtree/tree/develop/docker).
 
