@@ -62,7 +62,7 @@ Here are the commands related to diffing source code files.
 
 ### Options
 - `-f FORMAT` change the format (default `TEXT`), available `TEXT`, `XML`, `JSON`.
-- `o FILE` change the output file (default `stdout`).
+- `-o FILE` change the output file (default `stdout`).
 - `-g TREE_GENERATOR_ID` to force GumTree to use a specific tree generator.
 - `-m MATCHER_ID` to force GumTree to use a specific matcher.
 - `-M PROPERTY VALUE` add a matcher property, available: `bu_minsim`, `bu_minsize`, `st_minprio`, `st_priocalc`, `cd_labsim`, `cd_maxleaves`, `cd_structsim1`, `cd_structsim2`, `xy_minsim`.
