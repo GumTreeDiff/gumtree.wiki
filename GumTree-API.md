@@ -1,4 +1,4 @@
-You can use GumTree directly from Java code. Here are some examples (it should compatible with the version at the latest commit):
+You can use GumTree directly from Java code. Here are some examples (it should be compatible with the version at the latest commit):
 
 # Parsing a file
 
