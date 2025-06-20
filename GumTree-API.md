@@ -4,7 +4,7 @@ You can use GumTree directly from Java code. Here are some examples (it should c
 
 ## Using the generator registry
 
-```
+```java
 Run.initGenerators(); // registers the available parsers
 String file = "myfile.java";
 TreeContext tc = TreeGenerators.getInstance().getTree(file); // retrieves and applies the default parser for the file 
@@ -15,14 +15,14 @@ System.out.println(TreeIoUtils.toLisp(tc).toString()); // displays the tree in L
 
 ## Using a specific generator
 
-```
+```java
 String file = "myfile.java";
 Tree tree = new JdtTreeGenerator().generateFrom().file(file).getRoot(); // instantiates and applies the JDT generator
 ```
 
 # Computing the mappings between two trees
 
-```
+```java
 Run.initGenerators(); // registers the available parsers
 String srcFile = "file_v0.java";
 String dstFile = "file_v1.java";
@@ -34,7 +34,7 @@ MappingStore mappings = defaultMatcher.match(src, dst); // computes the mappings
 
 # Computing the edit script between two trees
 
-```
+```java
 Run.initGenerators(); // registers the available parsers
 String srcFile = "file_v0.java";
 String dstFile = "file_v1.java";
