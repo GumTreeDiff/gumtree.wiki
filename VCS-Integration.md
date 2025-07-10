@@ -30,7 +30,8 @@ For [`jj`](https://github.com/jj-vcs/jj), I had luck with the following config i
 ```toml
 [merge-tools.gumtree-docker]
 program="docker"
-diff-args = ["run", "--platform", "linux/amd64", "-v", "./$left:/diff/left", "-v", "./$right:/diff/right", "-p", "4567:4567", "gumtreediff/gumtree", "webdiff", "left/", "right/",]
+diff-args = ["run", "--platform", "linux/amd64", "-v", "./$left:/diff/left", "-v", "./$right:/diff/right",
+             "-p", "4567:4567", "gumtreediff/gumtree", "webdiff", "left/", "right/",]
 ```
 
 Then, you can do e.g. `jj diff --tool gumtree-docker`.
