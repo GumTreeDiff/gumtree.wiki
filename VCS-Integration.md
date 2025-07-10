@@ -19,3 +19,27 @@ cmd = gumtree webdiff $LOCAL $REMOTE
 and then use `git difftool -d`.
 
 You can also integrate our Docker container with git, see more information on the [README](https://github.com/GumTreeDiff/gumtree/tree/main/docker#user-content-git-integration) of our Dockerfile.
+
+
+## Jujutsu/jj
+
+For [`jj`](https://github.com/jj-vcs/jj), I had luck with the following config in MacOS/ARM.
+
+### Docker
+
+```toml
+[merge-tools.gumtree-docker]
+program="docker"
+diff-args = ["run", "--platform", "linux/amd64", "-v", "./$left:/diff/left", "-v", "./$right:/diff/right", "-p", "4567:4567", "gumtreediff/gumtree", "webdiff", "left/", "right/",]
+```
+
+Then, you can do e.g. `jj diff --tool gumtree-docker`.
+
+Notes:
+
+- On the first run, it will take a while to load the 1GB+ image. If a pager is interfering with the process, try waiting, or try `jj diff --tool gumtree-docker`.
+- There is currently no "linux/arm" image, unfortunately. My experiment used https://orbstack.dev/, I have not tested this on Docker Desktop or Colima (but hopefully it works the same).
+
+## Non-Docker
+
+TODO
