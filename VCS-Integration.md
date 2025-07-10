@@ -39,7 +39,7 @@ Then, you can do e.g. `jj diff --tool gumtree-docker`.
 Notes:
 
 - On the first run, it will take a while to load the 1GB+ image. If a pager is interfering with the process, try waiting, or try `jj diff --tool gumtree-docker`.
-- There is currently no "linux/arm" image, unfortunately. My experiment used https://orbstack.dev/, I have not tested this on Docker Desktop or Colima (but hopefully it works the same).
+- There is currently no `linux/arm` image, unfortunately. My experiment used https://orbstack.dev/. I have not tested this on Docker Desktop or Colima (but hopefully it works the same, please edit this if you test it!).
 - See also the [Docker instructions](https://github.com/GumTreeDiff/gumtree/tree/main/docker#user-content-git-integration) for some debugging hints.
 
 ### Non-Docker
