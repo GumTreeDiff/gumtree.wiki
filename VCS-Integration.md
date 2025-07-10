@@ -40,6 +40,6 @@ Notes:
 - On the first run, it will take a while to load the 1GB+ image. If a pager is interfering with the process, try waiting, or try `jj diff --tool gumtree-docker`.
 - There is currently no "linux/arm" image, unfortunately. My experiment used https://orbstack.dev/, I have not tested this on Docker Desktop or Colima (but hopefully it works the same).
 
-## Non-Docker
+### Non-Docker
 
 TODO
