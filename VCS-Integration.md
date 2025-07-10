@@ -40,7 +40,7 @@ Notes:
 
 - On the first run, it will take a while to load the 1GB+ image. If a pager is interfering with the process, try waiting, or try `jj diff --tool gumtree-docker --no-pager`.
 - There is currently no `linux/arm` image, unfortunately. My experiment used https://orbstack.dev/ for running an Linux/amd64 image on Darwin/ARM. I have not tested this on Docker Desktop or Colima (but hopefully it works the same, please edit this if you test it!).
-- See also the [Docker instructions](https://github.com/GumTreeDiff/gumtree/tree/main/docker#user-content-git-integration) for some debugging hints.
+- For debugging, use `jj diff --tool gumtree-docker --debug`. There are instructions for starting a debug shell in the [Docker instructions](https://github.com/GumTreeDiff/gumtree/tree/main/docker#user-content-git-integration).
 
 ### Non-Docker
 
