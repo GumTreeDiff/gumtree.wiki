@@ -48,6 +48,24 @@ Here are the commands related to diffing source code files.
 - `-M PROPERTY VALUE` add a matcher property, available: `bu_minsim`, `bu_minsize`, `st_minprio`, `st_priocalc`, `cd_labsim`, `cd_maxleaves`, `cd_structsim1`, `cd_structsim2`, `xy_minsim`.
 - `-x COMMAND` use an external command to produce a XML compatible GumTree AST. The command must be of the form `COMMAND $FILE` where `$FILE` will be automatically replaced by the file to parse.
 
+## HtmlDiff
+
+### Usage 
+`gumtree htmldiff FILE1 FILE2`
+
+### Description
+`webdiff` starts a web server that displaying a diff between two files or two folders.
+
+### Arguments
+- `FILE1` the source path, a file.
+- `FILE2` the destination path, a file.
+
+### Options
+- `-g TREE_GENERATOR_ID` to force GumTree to use a specific tree generator.
+- `-m MATCHER_ID` to force GumTree to use a specific matcher.
+- `-M PROPERTY VALUE` add a matcher property, available: `bu_minsim`, `bu_minsize`, `st_minprio`, `st_priocalc`, `cd_labsim`, `cd_maxleaves`, `cd_structsim1`, `cd_structsim2`, `xy_minsim`.
+- `-x COMMAND` use an external command to produce a XML compatible GumTree AST. The command must be of the form `COMMAND $FILE` where `$FILE` will be automatically replaced by the file to parse.
+
 ## TextDiff 
 
 ### Usage
