@@ -32,6 +32,10 @@ In this page, you'll find the exhaustive list of language and backends available
 
 * **go-treesitter-ng**: tree-sitter backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
 
+## Haskell
+
+* **haskell-treesitter-ng**: tree-sitter backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+
 ## Java
 
 * **java-jdt**: JDT backend (default) ![status](https://img.shields.io/badge/status-stable-green)
@@ -81,6 +85,10 @@ In this page, you'll find the exhaustive list of language and backends available
 ## Swift
 
 * **swift-treesitter-ng**: tree-sitter backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+
+## TSX
+
+* **tsx-treesitter-ng**: tree-sitter backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
 
 ## TypeScript
 
