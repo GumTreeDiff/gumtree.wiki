@@ -8,7 +8,7 @@ In this page, you'll find the exhaustive list of language and backends available
 
 * **c-cocci**: gum backend (default) ![status](https://img.shields.io/badge/status-retired-red)
 * **c-srcml**: srcML backend ![status](https://img.shields.io/badge/status-testing-blue)
-* **c-treesitter**: tree-sitter backend ![status](https://img.shields.io/badge/status-testing-blue)
+* **c-treesitter-ng**: tree-sitter backend ![status](https://img.shields.io/badge/status-testing-blue)
 
 ## C++
 
@@ -46,8 +46,8 @@ In this page, you'll find the exhaustive list of language and backends available
 
 ## JavaScript
 
-* **js-acorn**: Acorn backend (default) ![status](https://img.shields.io/badge/status-retired-red)
-* **js-treesitter-ng**: tree-sitter backend ![status](https://img.shields.io/badge/status-testing-blue)
+* **js-acorn**: Acorn backend ![status](https://img.shields.io/badge/status-retired-red)
+* **js-treesitter-ng**: tree-sitter backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
 * **js-rhino**: Rhino backend ![status](https://img.shields.io/badge/status-error-red) (the parser is stuck on old JS versions)
 
 ## Kotlin
@@ -65,8 +65,8 @@ In this page, you'll find the exhaustive list of language and backends available
 
 ## Python
 
-* **python-pythonparser**: pythonparser backend (default) ![status](https://img.shields.io/badge/status-retired-red)
-* **python-treesitter-ng**: tree-sitter backend  ![status](https://img.shields.io/badge/status-testing-blue)
+* **python-pythonparser**: pythonparser backend ![status](https://img.shields.io/badge/status-retired-red)
+* **python-treesitter-ng**: tree-sitter backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
 
 ## R
 
@@ -101,4 +101,4 @@ In this page, you'll find the exhaustive list of language and backends available
 ## XML
 
 * **xml-antlr**: antlr backend ![status](https://img.shields.io/badge/status-retired-red)
-* **xml-jsoup**: JSoup backend ![status](https://img.shields.io/badge/status-testing-blue)
+* **xml-jsoup**: JSoup backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
