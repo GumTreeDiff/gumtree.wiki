@@ -16,7 +16,7 @@ Here are the commands related to diffing source code files.
 `gumtree webdiff PATH1 PATH2`
 
 ### Description
-`webdiff` starts a web server that displaying a diff between two files or two folders.
+`webdiff` starts a web server that displays a diff between two files or two folders.
 
 ### Arguments
 - `PATH1` the source path, either a file or a folder.
@@ -54,13 +54,14 @@ Here are the commands related to diffing source code files.
 `gumtree htmldiff FILE1 FILE2`
 
 ### Description
-`webdiff` starts a web server that displaying a diff between two files or two folders.
+`htmldiff` writes a static HTML diff for two files to standard output.
 
 ### Arguments
 - `FILE1` the source path, a file.
 - `FILE2` the destination path, a file.
 
 ### Options
+- `-o FILE` write the HTML output to a file instead of standard output.
 - `-g TREE_GENERATOR_ID` to force GumTree to use a specific tree generator.
 - `-m MATCHER_ID` to force GumTree to use a specific matcher.
 - `-M PROPERTY VALUE` add a matcher property, available: `bu_minsim`, `bu_minsize`, `st_minprio`, `st_priocalc`, `cd_labsim`, `cd_maxleaves`, `cd_structsim1`, `cd_structsim2`, `xy_minsim`.

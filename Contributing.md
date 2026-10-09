@@ -2,7 +2,7 @@ We welcome new contributors to GumTree. On this page, we list several informatio
 
 # Recommended tools
 
-We recommend GumTree developers to use IntelliJ as it is the only IDE we tested that is capable of a smooth integration with our Gradle build chain. To debug gumtree, it is recommended to use the run task with the params property (i.e. `./gradlew run -Pparams="['webdiff', 'v0.java', 'v1.java']"` or `./gradlew run --args='webdiff v0.java v1.java'`).
+We recommend GumTree developers to use IntelliJ as it is the only IDE we tested that is capable of a smooth integration with our Gradle build chain. To run the CLI from the source tree, use the distribution project's `run` task, for example: `./gradlew :dist:run --args='webdiff v0.java v1.java'`.
 
 # Release policy
 
@@ -16,33 +16,31 @@ All development happen on the `main` branch. Specific releases are associated to
 
 # Code policy
 
-GumTree has strict coding style policies. There are enforced using checkstyle. To check if you code is compliant, use the command `gradle check`.
+GumTree has strict coding style policies enforced using Checkstyle. To check whether your code is compliant, run `./gradlew check` from the repository root (on Windows, use `gradlew.bat check`).
 
 # Commit messages
 
-Commit messages should follow the [conventional commit](https://www.conventionalcommits.org/en/v1.0.0/) specification. More specifically we use the following categories:
-- `feat:` for features
-- `fix:` for bugfixes
-- `doc-feat`: for new documentation (CI is skipped in this case)
-- `doc-fix`: for documentation corrections (CI is skipped in this case)
-- `ci-feat`: for new CI features
-- `ci-fix`: for fixes related to the CI
+Commit messages should follow the [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) format: `<type>[optional scope]: <description>`. Common types include `feat`, `fix`, `docs`, `refactor`, `test`, `build`, `ci`, and `chore`; for example, `fix(core): handle empty trees`.
 
-In addition, we have implemented a set of additional keywords that can have an effect on the continuous integration (CI) process:
-- `[no ci]`: skips the CI
+The current GitHub build workflows skip the build when the commit subject starts with `doc` or contains `[no ci]`. Use `[no ci]` only when intentionally skipping CI; documentation commits using a `docs:` subject are also skipped.
 
 # Release
 
-We have three distribution channels: `github maven packages`, `dockerhub image` and `github releases`.
+GumTree publishes Maven artifacts to Maven Central, release distributions to GitHub Releases, and a Docker image to Docker Hub.
 
-[Dockerhub images](https://hub.docker.com/repository/docker/gumtreediff/gumtree) are deployed at each commit via an automated build setup in the Docker hub repository.
+[Docker image](https://hub.docker.com/r/gumtreediff/gumtree) builds are run by the scheduled nightly workflow and can also be triggered manually from `main`; images are not deployed for every commit.
 
-[Snapshot Github maven packages](https://github.com/orgs/GumTreeDiff/packages?repo_name=gumtree) are deployed weekly (every Sunday at 23:59) via the CI.
+Snapshot Maven artifacts are published to Maven Central weekly from the scheduled workflow when the project version ends in `-SNAPSHOT`.
 
-[Github maven packages](https://github.com/orgs/GumTreeDiff/packages?repo_name=gumtree) and [Github releases](https://github.com/GumTreeDiff/gumtree/releases) are deployed via the CI via the push of a tag with a semver compliant name (i.e. `v2.1.1`). The `build.gradle` file is checked to ensure that the versions correspond. 
+To make a release:
 
-```
-git checkout main
-git tag -a vX.Y.Z -m "Release X.Y.Z"
-git push --tags
-```
+1. Set `projectsVersion` in the root `build.gradle` to the intended non-`SNAPSHOT` version and add the matching `## v<version>` section to `CHANGELOG.md`.
+2. Commit and push those release changes.
+3. Create and push a `v<version>` tag pointing to that commit:
+
+   ```
+   git tag -a vX.Y.Z -m "Release X.Y.Z"
+   git push origin vX.Y.Z
+   ```
+
+The release workflow proceeds only when the tag exactly matches `v` plus the non-`SNAPSHOT` version in `build.gradle`. It builds the distribution, publishes the Maven artifacts through Sonatype to Maven Central, and creates a GitHub Release. Afterward, bump the project version to the next `-SNAPSHOT` version in a follow-up commit.

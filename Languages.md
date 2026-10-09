@@ -1,104 +1,100 @@
-In this page, you'll find the exhaustive list of language and backends available in GumTree. For each backend you will find a status, either:
-* ![status](https://img.shields.io/badge/status-stable-green) backend is working fine
-* ![status](https://img.shields.io/badge/status-testing-blue) backend is not battle tested
-* ![status](https://img.shields.io/badge/status-error-red) backend is known to have issues
-* ![status](https://img.shields.io/badge/status-retired-red) backend is retired
+# Built-in language generators
+
+This page lists the generator IDs registered by the current GumTree distribution. Use an ID with the `-g` option to select a generator explicitly. Unless noted otherwise, the tree-sitter generators are included in the distribution and do not require a separate parser executable. The srcML generators require the external `srcml` executable.
 
 ## C
 
-* **c-cocci**: gum backend (default) ![status](https://img.shields.io/badge/status-retired-red)
-* **c-srcml**: srcML backend ![status](https://img.shields.io/badge/status-testing-blue)
-* **c-treesitter-ng**: tree-sitter backend ![status](https://img.shields.io/badge/status-testing-blue)
+* **c-treesitter-ng**: tree-sitter (default)
+* **c-srcml**: srcML
 
 ## C++
 
-* **cpp-srcml**: srcML backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
-* **cs-treesitter-ng**: tree-sitter backend ![status](https://img.shields.io/badge/status-testing-blue)
+* **cpp-treesitter-ng**: tree-sitter (default)
+* **cpp-srcml**: srcML
 
 ## C#
 
-* **cs-treesitter-ng**: tree-sitter backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
-* **cs-srcml**: srcML backend ![status](https://img.shields.io/badge/status-testing-blue)
+* **cs-treesitter-ng**: tree-sitter (default)
+* **cs-srcml**: srcML
 
 ## CMake
 
-* **cmake-treesitter-ng**: tree-sitter backend ![status](https://img.shields.io/badge/status-testing-blue)
+* **cmake-treesitter-ng**: tree-sitter
 
 ## CSS
 
-* **css-phcss**: phcss (default) ![status](https://img.shields.io/badge/status-stable-green)
+* **css-phcss**: ph-css (default)
 
 ## Go
 
-* **go-treesitter-ng**: tree-sitter backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+* **go-treesitter-ng**: tree-sitter (default)
 
 ## Haskell
 
-* **haskell-treesitter-ng**: tree-sitter backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+* **haskell-treesitter-ng**: tree-sitter (default)
 
 ## Java
 
-* **java-jdt**: JDT backend (default) ![status](https://img.shields.io/badge/status-stable-green)
-* Spoon backend, see <https://github.com/SpoonLabs/gumtree-spoon-ast-diff/> for how to use it.
-* **java-javaparser**: JavaParser backend ![status](https://img.shields.io/badge/status-stable-green)
-* **java-srcml**: srcML backend ![status](https://img.shields.io/badge/status-testing-blue)
-* **java-treesitter-ng**: tree-sitter backend ![status](https://img.shields.io/badge/status-testing-blue)
+* **java-jdt**: JDT (default)
+* **java-jdtc**: JDT with comments
+* **java-cdjdt**: ChangeDistiller JDT
+* **java-javaparser**: JavaParser
+* **java-treesitter-ng**: tree-sitter
+* **java-srcml**: srcML
 
 ## JavaScript
 
-* **js-acorn**: Acorn backend ![status](https://img.shields.io/badge/status-retired-red)
-* **js-treesitter-ng**: tree-sitter backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
-* **js-rhino**: Rhino backend ![status](https://img.shields.io/badge/status-error-red) (the parser is stuck on old JS versions)
+* **js-treesitter-ng**: tree-sitter (default)
+* **js-rhino**: Rhino
 
 ## Kotlin
 
-* **kotlin-treesitter-ng**: tree-sitter backend ![status](https://img.shields.io/badge/status-testing-blue)
+* **kotlin-treesitter-ng**: tree-sitter
 
-## Ocaml
+## OCaml
 
-* **ocaml-treesitter-ng**: tree-sitter backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+* **ocaml-treesitter-ng**: tree-sitter (default)
 
 ## PHP
 
-* **php-antlr**: antlr backend ![status](https://img.shields.io/badge/status-retired-red)
-* **php-treesitter-ng**: tree-sitter backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+* **php-treesitter-ng**: tree-sitter (default)
 
 ## Python
 
-* **python-pythonparser**: pythonparser backend ![status](https://img.shields.io/badge/status-retired-red)
-* **python-treesitter-ng**: tree-sitter backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+* **python-treesitter-ng**: tree-sitter (default)
 
 ## R
 
-* **r-antlr**: fastr backend ![status](https://img.shields.io/badge/status-retired-r)
-* **r-treesitter-r**: tree-sitter backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+* **r-treesitter-r**: tree-sitter (default)
 
 ## Ruby
 
-* **ruby-jruby**: JRuby backend ![status](https://img.shields.io/badge/status-retired-red)
-* **ruby-treesitter-ng**: tree-sitter backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+* **ruby-treesitter-ng**: tree-sitter
 
 ## Rust
 
-* **rust-treesitter-ng**: tree-sitter backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+* **rust-treesitter-ng**: tree-sitter
 
 ## Swift
 
-* **swift-treesitter-ng**: tree-sitter backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+* **swift-treesitter-ng**: tree-sitter
 
 ## TSX
 
-* **tsx-treesitter-ng**: tree-sitter backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+* **tsx-treesitter-ng**: tree-sitter (default)
 
 ## TypeScript
 
-* **ts-treesitter-ng**: tree-sitter backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+* **ts-treesitter-ng**: tree-sitter (default)
+
+## JSON
+
+* **json-jackson**: Jackson (default)
 
 ## YAML
 
-* **yaml-snakeyaml**: SnakeYAML backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+* **yaml-snakeyaml**: SnakeYAML (default)
 
 ## XML
 
-* **xml-antlr**: antlr backend ![status](https://img.shields.io/badge/status-retired-red)
-* **xml-jsoup**: JSoup backend (default) ![status](https://img.shields.io/badge/status-testing-blue)
+* **xml-jsoup**: jsoup (default)

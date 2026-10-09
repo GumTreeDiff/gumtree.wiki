@@ -4,13 +4,9 @@ GumTree requires Java 17 to run.
 
 ## Prerequisites
 
-* You have to install [srcML](http://www.srcml.org/) to enable the srcML backend
-* You have to install [cgum](https://github.com/GumTreeDiff/cgum) to enable the Coccinelle backend
-* You have to install [pythonparser](https://github.com/GumTreeDiff/pythonparser) to enable the Parso backend
-* You have to install [jsparser](https://github.com/GumTreeDiff/jsparser) to enable the Acorn backend
-* You have to install [tree-sitter-parser](https://github.com/GumTreeDiff/tree-sitter-parser) to enable the tree-sitter backend
+No external parser is required for the standard distribution. The tree-sitter generators are included in GumTree and run through Java bindings.
 
-All these external tools have to be available in your system's path.
+To use the optional srcML generators, install [srcML](http://www.srcml.org/) and make the `srcml` executable available on your `PATH`. GumTree also accepts a custom executable path through the `gt.srcml.path` system property.
 
 ## Install from a release
 
@@ -40,7 +36,7 @@ GumTree's Maven modules are available on [Maven Central](https://search.maven.or
     <dependency>
       <groupId>com.github.gumtreediff</groupId>
       <artifactId>core</artifactId>
-      <version>3.0.0</version>
+      <version>4.1.0</version>
     </dependency>
 ```
 
@@ -48,13 +44,13 @@ If you are on gradle, declare your dependencies this way
 
 ```groovy
 dependencies {
-    implementation 'com.github.gumtreediff:core:3.0.0'
+    implementation 'com.github.gumtreediff:core:4.1.0'
 }
 ```
 
 ## Install from Docker
 
-You can use our docker image. Follow [our instructions](https://github.com/GumTreeDiff/gumtree/tree/develop/docker).
+You can use our [Docker image](https://hub.docker.com/r/gumtreediff/gumtree). See the [Docker instructions](https://github.com/GumTreeDiff/gumtree/tree/main/docker).
 
 # Usage
 
